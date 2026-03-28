@@ -1,0 +1,23 @@
+node_modules
+dist
+*.log
+
+# ---------------------------------------------------------------------------
+# Secrets & local environment — NEVER commit real values.
+# Put DB password, JWT secret, OpenRouter key, Judge0 key, etc. in ONE file:
+# `.env` (copy from `.env.example`). Also ignore common alternate names:
+# ---------------------------------------------------------------------------
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+secrets.env
+local.env
+
+# Data imports (do not commit)
+DSA_Question_Bank_Enriched.csv
+DSA_Question_Bank_Enriched.html

@@ -1,0 +1,427 @@
+StepUp
+Database & Data Model PRD
+Version 1.0 — March 2026
+
+1. Current Storage Architecture
+StepUp currently uses browser localStorage as its sole data store. All data is JSON-serialized and stored under specific keys.
+1.1 Storage Keys
+Key
+Module
+Purpose
+Structure
+StepUp
+prepStorage.ts
+Main app data
+{ answers, progress, settings, streak }
+StepUp_Practice
+practiceHistory.ts
+Submission history
+{ [questionId]: Submission[] }
+DSA_Progress
+dsaStorage.ts
+DSA completion tracking
+{ [questionId]: { completed, notes } }
+StepUp_AIQuestions
+aiQuestionGenerator.ts
+AI-generated questions
+Question[]
+
+2. Data Models
+2.1 PrepData (Main Store)
+Field
+Type
+Description
+answers
+Record<string, any>
+Map of questionId → workspace answers object
+progress
+Record<string, PrepProgress>
+Map of questionId → progress tracking
+settings.theme
+light | dark
+UI theme preference
+settings.apiKey
+string
+OpenRouter API key
+settings.aiProvider
+openrouter | none
+AI provider selection
+settings.model
+string
+Selected LLM model ID
+settings.customModel
+string
+Custom model override
+settings.useCustomModel
+boolean
+Whether to use custom model
+settings.targetLevel
+string
+Target interview level (Senior/Staff/Principal)
+streak.lastPracticeDate
+string (ISO date)
+Date of last practice session
+streak.currentStreak
+number
+Consecutive practice days
+streak.longestStreak
+number
+All-time longest streak
+streak.totalSessions
+number
+Total practice sessions count
+2.2 PrepProgress
+Field
+Type
+Description
+questionId
+string
+Unique question identifier
+category
+string
+HLD | LLD | DB | TD | STAR
+lastStep
+number
+Index of last active step
+completedSteps
+number
+Count of validated steps
+totalSteps
+number
+Total enabled steps for this question
+score
+number (0-100)
+Calculated from validated_ok / total steps
+lastUpdated
+string (ISO)
+Timestamp of last update
+validated
+boolean
+Whether all steps are validated
+2.3 Submission (Practice History)
+Field
+Type
+Description
+id
+string
+Generated unique ID (base36 timestamp)
+questionId
+string
+Associated question ID
+category
+string
+Question category
+answers
+any
+Complete snapshot of all workspace answers
+stepStatuses
+Record<string, string>
+Status of each step at submission time
+validationSummary
+Array<{step, status, messageCount}>
+Summary of validation results per step
+score
+number (0-100)
+Overall score at submission
+timestamp
+string (ISO)
+When the submission was saved
+
+2.4 HLD StepAnswers
+Field
+Type
+Description
+functionalRequirements
+string
+Free-text functional requirements
+nonFunctionalRequirements
+string
+Free-text NFRs
+capacityPlanning
+CapacityPlanning
+QPS, peak QPS, DAU, item size, retention, notes
+entities
+EntityRow[]
+Array of { id, name, description, keyFields }
+apis
+ApiEndpoint[]
+Array of { id, method, path, requestSchema, responseSchema, notes }
+dataFlow
+string
+Free-text data flow description
+hldNotes
+string
+Text notes for HLD diagram
+hldVoiceNotes
+string
+Voice transcriptions for HLD
+hldDiagram
+any
+Serialized SVG diagram state (shapes, arrows, positions)
+deepDives
+Record<string, string>
+Map of topic name → answer text
+2.5 LLD Answers
+Field
+Type
+Description
+functionalRequirements
+string
+LLD-specific functional requirements
+constraints
+string
+System constraints
+assumptions
+string
+Design assumptions
+classes
+DomainClass[]
+{ id, name, type, responsibilities, keyFields }
+methodsByClass
+Record<string, ClassMethod[]>
+Methods per class: { id, name, signature, description }
+solidExplanation
+string
+How SOLID principles apply
+patternsUsed
+PatternUsed[]
+{ pattern, description }
+concurrencyStrategy
+string
+Concurrency approach
+sharedState
+string
+Shared mutable state identification
+failureScenarios
+string
+Failure modes
+testability
+string
+Testing strategy
+evolution
+string
+Future extensibility
+observability
+string
+Monitoring/logging approach
+2.6 DB Answers
+Field
+Type
+Description
+functionalFlows
+string
+What needs to be stored/queried
+nfrImpact
+string
+Scale, latency, consistency requirements
+keyQuestions
+string
+Questions the data model must answer
+entities
+DbEntity[]
+{ id, name, attributes, primaryKey, constraints }
+accessPatterns
+AccessPattern[]
+{ id, entity, operation, pattern, frequency }
+relationships
+DbRelationship[]
+{ id, from, to, type (1:1/1:N/N:N), description }
+normalizationNotes
+string
+Normalization decisions
+denormalizationDecisions
+string
+Denormalization tradeoffs
+storageChoice
+SQL | NoSQL | Hybrid
+Primary storage engine choice
+storageJustification
+string
+Why this storage was chosen
+indexes
+DbIndex[]
+{ id, table, columns, type, reason }
+tableDefinitions
+string
+DDL / schema definitions
+sampleQueries
+string
+Example queries
+tradeoffs
+string
+Design tradeoffs
+evolution
+string
+Future schema evolution plan
+partitioningStrategy
+string
+Sharding/partitioning approach
+
+2.7 Question Configuration
+Field
+Type
+Description
+id
+string
+Unique slug identifier (e.g., url-shortener)
+title
+string
+Display title
+description
+string
+Problem statement
+difficulty
+Easy | Medium | Hard
+Difficulty level
+category
+HLD | LLD | DB | TD | STAR
+Interview category
+tags
+string[]
+Topic tags for filtering
+estimatedMinutes
+number
+Expected time to complete
+constraints
+string (optional)
+System constraints
+steps
+Record<StepKey, StepConfig>
+Per-step config: { enabled, instructions, rubric, deepDiveTopics? }
+lldSteps
+LldSteps (optional)
+LLD-specific step configs
+dbSteps
+DbSteps (optional)
+DB-specific step configs
+tdSteps
+TdSteps (optional)
+TD-specific step configs
+starSteps
+StarSteps (optional)
+STAR-specific step configs
+2.8 DSA Question
+Field
+Type
+Description
+id
+string
+Unique ID (lc-topic-num-id or hr-topic-id)
+topic
+string
+DSA topic (e.g., Two Pointers, DP)
+platform
+LeetCode | HackerRank
+Problem source
+questionNumber
+string
+LeetCode problem number
+title
+string
+Problem title
+leetcodeUrl
+string
+Direct link to problem
+difficulty
+Easy | Medium | Hard
+Difficulty level
+tags
+string[]
+Algorithm/data structure tags
+
+3. Data Access Patterns
+Operation
+Frequency
+Pattern
+Save answers
+Every keystroke (500ms debounce)
+Read-modify-write on StepUp.answers[questionId]
+Save progress
+On step change / validation
+Read-modify-write on StepUp.progress[questionId]
+Load answers
+On workspace mount
+Read StepUp.answers[questionId]
+Save submission
+On explicit save
+Append to StepUp_Practice[questionId]
+Get submissions
+On sidebar render
+Read StepUp_Practice[questionId], sort by timestamp DESC
+Toggle DSA complete
+On checkbox click
+Read-modify-write on DSA_Progress[questionId]
+Get streak
+On landing page / progress
+Read StepUp.streak, validate against today’s date
+Get all progress
+On progress dashboard
+Read all values from StepUp.progress
+4. Data Integrity & Constraints
+	•	No referential integrity enforcement — localStorage is flat key-value
+	•	Question IDs must be unique across all categories
+	•	Submission IDs generated via Date.now().toString(36) + random — collision risk is negligible
+	•	Auto-save debounced at 500ms to prevent excessive writes
+	•	Streak calculation tolerates timezone drift (date-only comparison)
+5. Storage Limits & Risks
+	•	localStorage limit: ~5-10MB depending on browser
+	•	Risk: Heavy diagram users may approach limits with many questions
+	•	Mitigation: Consider IndexedDB for diagram data or implement data export
+	•	No cross-device sync — data is device-local only
+	•	No backup/restore mechanism currently
+6. Future Database Schema (PostgreSQL)
+When migrating to a server-side database (e.g., via Lovable Cloud/Supabase), the following schema is recommended:
+6.1 Tables
+Table
+Purpose
+Key Columns
+users
+User accounts
+id (UUID PK), email, created_at
+user_roles
+RBAC roles
+id, user_id (FK), role (enum: admin/user)
+questions
+Question bank
+id (text PK), title, category, difficulty, config (JSONB)
+workspace_answers
+User answers per question
+id, user_id (FK), question_id (FK), category, answers (JSONB), updated_at
+submissions
+Practice history
+id (UUID PK), user_id, question_id, answers (JSONB), score, validation_summary (JSONB), created_at
+dsa_progress
+DSA tracking
+id, user_id, question_id, completed (bool), notes, updated_at
+user_settings
+User preferences
+user_id (PK, FK), theme, api_key (encrypted), model, target_level
+user_streaks
+Streak tracking
+user_id (PK, FK), current_streak, longest_streak, total_sessions, last_practice_date
+6.2 Indexes
+Table
+Index
+Purpose
+workspace_answers
+(user_id, question_id) UNIQUE
+One active answer set per user per question
+submissions
+(user_id, question_id, created_at DESC)
+Fast history lookups
+dsa_progress
+(user_id, question_id) UNIQUE
+One progress record per user per problem
+questions
+(category, difficulty)
+Filter/browse by category
+6.3 RLS Policies
+	•	All user-data tables: users can only SELECT/INSERT/UPDATE their own rows (auth.uid() = user_id)
+	•	questions table: SELECT for all authenticated users, INSERT/UPDATE only for admin role
+	•	Admin role checked via security-definer function has_role(auth.uid(), ‘admin’)
+	•	user_roles table: SELECT only for admins, no self-assignment
+7. Migration Strategy
+	•	Phase 1: Add Lovable Cloud with user auth — keep localStorage as cache
+	•	Phase 2: Sync localStorage data to server on login (one-time migration per user)
+	•	Phase 3: Server becomes source of truth, localStorage as offline cache only
+	•	Phase 4: Remove localStorage dependency, add IndexedDB for offline support

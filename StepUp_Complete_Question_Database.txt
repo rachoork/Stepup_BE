@@ -1,0 +1,3969 @@
+StepUp — Complete Question Database
+Generated: 2026-03-23
+Total Questions: 133 (Design) + 415 (DSA) = 548
+Category Summary
+Category
+Count
+Easy
+Medium
+Hard
+HLD
+58
+2
+32
+24
+LLD
+21
+6
+14
+1
+DB
+10
+0
+6
+4
+TD
+24
+0
+5
+19
+STAR
+20
+0
+9
+11
+
+DSA Topic Summary
+S.No
+Topic
+Total
+LeetCode
+HackerRank
+Easy
+Medium
+Hard
+1
+Two Pointers
+29
+22
+7
+15
+11
+3
+2
+Hash Maps & Sets
+29
+19
+10
+15
+12
+2
+3
+Linked Lists
+35
+24
+11
+18
+17
+0
+4
+Fast & Slow Pointers
+12
+8
+4
+9
+3
+0
+5
+Sliding Window
+18
+13
+5
+3
+11
+4
+6
+Binary Search
+26
+20
+6
+7
+15
+4
+7
+Stacks
+19
+15
+4
+4
+14
+1
+8
+Heaps & Priority Queues
+23
+12
+11
+4
+11
+8
+9
+Intervals
+15
+10
+5
+2
+12
+1
+10
+Prefix Sums
+13
+8
+5
+1
+9
+3
+11
+Trees
+22
+14
+8
+8
+12
+2
+12
+Tries
+11
+10
+1
+1
+8
+2
+13
+Graphs
+26
+16
+10
+0
+21
+5
+14
+Backtracking
+18
+13
+5
+1
+14
+3
+15
+Dynamic Programming
+28
+18
+10
+1
+23
+4
+16
+Greedy
+10
+10
+0
+0
+8
+2
+17
+Sort & Search
+60
+37
+23
+30
+27
+3
+18
+Bit Manipulation
+17
+17
+0
+8
+7
+2
+19
+Math & Geometry
+4
+0
+4
+3
+1
+0
+
+TOTAL
+415
+286
+129
+130
+236
+49
+
+High-Level Design (HLD) (58 questions)
+S.No
+Title
+Difficulty
+Tags
+Min
+1
+Design a URL Shortener
+Medium
+Cache, Database, Hashing
+45
+2
+Design a News Feed / Timeline
+Hard
+Feed, Queue, Cache, Ranking
+60
+3
+Design a Real-Time Chat System
+Hard
+WebSocket, Queue, Database, Real-time
+60
+4
+Design a Notification System
+Medium
+Queue, Fan-out, Preferences
+45
+5
+Design an API Rate Limiter
+Easy
+Cache, Distributed Systems
+30
+6
+Design an API Gateway
+Medium
+Routing, Auth, Load Balancing
+45
+7
+Design a Distributed Cache Service
+Hard
+Cache, Distributed Systems, Consistency
+60
+8
+Design an E-Commerce Backend
+Hard
+Database, Payments, Inventory, Search
+60
+9
+Design an Online Payment System
+Hard
+Payments, Idempotency, Reconciliation
+60
+10
+Design a Ride-Hailing Service
+Hard
+Geospatial, Real-time, Matching, Pricing
+60
+11
+Design a Video Streaming Platform
+Hard
+CDN, Encoding, Storage, Streaming
+60
+12
+Design a File Storage & Sync Service
+Hard
+Storage, Sync, Versioning, Conflict Resolution
+60
+13
+Design an Autocomplete / Typeahead Service
+Medium
+Trie, Cache, Search, Real-time
+45
+14
+Design a Full-Text Search Service
+Hard
+Search, Indexing, Inverted Index
+60
+15
+Design an Online Ticket Booking Platform
+Medium
+Booking, Locking, Payments, Inventory
+45
+16
+Design a Log Aggregator & Analytics Pipeline
+Medium
+Streaming, Storage, Indexing, Pipeline
+45
+17
+Design a Metrics, Monitoring & Alerting System
+Hard
+Time-series, Monitoring, Alerting
+60
+18
+Design a Feature Flag / Experimentation Service
+Medium
+Feature Flags, Targeting, Rollout
+45
+19
+Design an A/B Testing Platform
+Medium
+Experimentation, Statistics, Analytics
+45
+20
+Design a Job/Task Queue & Worker System
+Medium
+Queue, Workers, DLQ, Retries
+45
+21
+Design a Distributed Job Scheduler / Cron Service
+Medium
+Scheduler, Distributed Systems, Cron
+45
+22
+Design a Multi-Tenant SaaS Platform
+Hard
+Multi-tenancy, Isolation, Billing
+60
+23
+Design an Authentication & Authorization System
+Medium
+Auth, OAuth, RBAC, Security
+45
+24
+Design a Social Graph Service
+Medium
+Graph, Recommendations, Database
+45
+25
+Design an Online Learning Platform
+Medium
+Video, Progress, Content, Quizzes
+45
+26
+Design a ML Model Serving Platform
+Hard
+ML, Serving, Versioning, Monitoring
+60
+27
+Design Instagram / Photo-Sharing Platform
+Hard
+CDN, Media, Feed, Storage
+60
+28
+Design WhatsApp Status / Instagram Stories
+Medium
+Ephemeral, Fan-out, TTL, Privacy
+45
+29
+Design Google Calendar / Scheduling System
+Hard
+Scheduling, Recurring Events, Time Zones, Notifications
+60
+30
+Design a Friend Recommendation Service
+Hard
+Graph, ML, Ranking, Recommendations
+60
+31
+Design a Bookmarking / Save-for-Later System
+Medium
+Storage, Search, Sync, Deduplication
+45
+32
+Design a Configuration Management Service
+Medium
+Config, Versioning, Rollout, Validation
+45
+33
+Design a CI/CD Pipeline System
+Hard
+CI/CD, Pipelines, Runners, Artifacts
+60
+34
+Design a Service Discovery System
+Medium
+Service Discovery, Health Checks, DNS, Load Balancing
+45
+35
+Design a Secrets Management System
+Hard
+Security, Encryption, Secrets, Audit
+60
+36
+Design a Schema Registry for Event Streams
+Medium
+Schema, Event Streams, Compatibility, Validation
+45
+37
+Design an Analytics Event Ingestion & Dashboard System
+Hard
+Analytics, Streaming, Time-Series, Dashboard
+60
+38
+Design an Ads Serving System
+Hard
+Ads, Ranking, Targeting, Fraud Detection
+60
+39
+Design a Trending Topics / Hashtag System
+Medium
+Streaming, Sliding Window, Ranking, Spam
+45
+40
+Design a Recently Viewed / Activity Log System
+Easy
+Activity Log, Storage, Privacy, Retention
+30
+41
+Design Search Autocomplete for Code or Logs
+Medium
+Search, Autocomplete, Trie, Ranking
+45
+42
+Design an Incident Management System
+Hard
+Incident, On-Call, Alerting, Escalation
+60
+43
+Design a Distributed Tracing System
+Hard
+Tracing, Observability, Sampling, Visualization
+60
+44
+Design a Canary Deployment System
+Medium
+Deployment, Canary, Traffic Splitting, Rollback
+45
+45
+Design a Backup and Restore Service
+Medium
+Backup, Restore, Snapshots, Consistency
+45
+46
+Design a Global Feature Kill-Switch System
+Medium
+Feature Flags, Kill Switch, Propagation, Reliability
+45
+47
+Design the ETA / Routing Service
+Medium
+Geospatial, Routing, ETA, Caching
+45
+48
+Design the Surge Pricing Service
+Medium
+Pricing, Geospatial, Real-time, Metrics
+45
+49
+Design a Like / Reaction Service at Scale
+Medium
+Counters, Idempotency, Hot Keys, Fan-out
+45
+50
+Design a Comment Service
+Medium
+Threading, Pagination, Ranking, Spam
+45
+51
+Design the Promotions / Discount Engine
+Medium
+E-commerce, Rules Engine, Promotions, Performance
+45
+52
+Design Order State Machine & Event System
+Medium
+State Machine, Events, Idempotency, E-commerce
+45
+53
+Design a Global Rate Limiting Service
+Hard
+Rate Limiting, Distributed, Multi-DC, Quotas
+60
+54
+Design a Centralized Audit Logging Service
+Medium
+Audit, Logging, Compliance, Search
+45
+55
+Design a Checkout / Cart System
+Medium
+E-commerce, Checkout, Payments, Cart
+45
+56
+Design an Inventory Management System
+Medium
+Inventory, Warehousing, E-commerce, Concurrency
+45
+57
+Design a Recommendation Engine
+Hard
+ML, Recommendations, Collaborative Filtering, Pipeline
+60
+58
+Design a Music Streaming Platform (Spotify)
+Hard
+Streaming, CDN, Recommendations, Search, Real-time
+60
+
+1. Design a URL Shortener
+Difficulty: Medium  |  ID: url-shortener
+Design a URL shortening service like bit.ly that takes long URLs and generates short, unique aliases.
+2. Design a News Feed / Timeline
+Difficulty: Hard  |  ID: news-feed
+Design a social media news feed system like Facebook, Twitter, or LinkedIn.
+3. Design a Real-Time Chat System
+Difficulty: Hard  |  ID: real-time-chat
+Design a real-time messaging system like WhatsApp or Slack with 1:1 chats, group chats, and offline sync.
+4. Design a Notification System
+Difficulty: Medium  |  ID: notification-system
+Design a notification system supporting email, push, in-app notifications with fan-out and user preferences.
+5. Design an API Rate Limiter
+Difficulty: Easy  |  ID: rate-limiter
+Design a distributed rate limiting service supporting global and per-user limits with multiple algorithms.
+6. Design an API Gateway
+Difficulty: Medium  |  ID: api-gateway
+Design an API gateway handling routing, authentication, rate limiting, load balancing for microservices.
+7. Design a Distributed Cache Service
+Difficulty: Hard  |  ID: distributed-cache
+Design a distributed cache service similar to Redis or Memcached as a managed service.
+8. Design an E-Commerce Backend
+Difficulty: Hard  |  ID: ecommerce-backend
+Design the backend for an e-commerce platform including product catalog, shopping cart, order management, and payments.
+9. Design an Online Payment System
+Difficulty: Hard  |  ID: payment-system
+Design an online payment system with idempotent payments, retries, refunds, and reconciliation.
+10. Design a Ride-Hailing Service
+Difficulty: Hard  |  ID: ride-hailing
+Design a ride-hailing service like Uber with driver-rider matching, ETA, surge pricing, and live tracking.
+11. Design a Video Streaming Platform
+Difficulty: Hard  |  ID: video-streaming
+Design a video streaming platform like YouTube or Netflix with upload, encoding, CDN, and adaptive playback.
+12. Design a File Storage & Sync Service
+Difficulty: Hard  |  ID: file-storage-sync
+Design a file storage and sync service like Google Drive or Dropbox with versioning and real-time sync.
+13. Design an Autocomplete / Typeahead Service
+Difficulty: Medium  |  ID: autocomplete-typeahead
+Design a search autocomplete and typeahead service with real-time suggestions and personalization.
+14. Design a Full-Text Search Service
+Difficulty: Hard  |  ID: full-text-search
+Design a full-text search service similar to ElasticSearch with indexing, querying, and ranking.
+15. Design an Online Ticket Booking Platform
+Difficulty: Medium  |  ID: ticket-booking
+Design an online ticket booking platform with seat selection, seat locking, and overbooking management.
+16. Design a Log Aggregator & Analytics Pipeline
+Difficulty: Medium  |  ID: log-aggregator
+Design a log aggregation and analytics pipeline handling log ingestion, storage, indexing, and querying.
+17. Design a Metrics, Monitoring & Alerting System
+Difficulty: Hard  |  ID: metrics-monitoring
+Design a Prometheus-like metrics collection, monitoring, and alerting system.
+18. Design a Feature Flag / Experimentation Service
+Difficulty: Medium  |  ID: feature-flags
+Design a feature flag service supporting rollouts, user targeting, percentage-based releases, and audit logging.
+19. Design an A/B Testing Platform
+Difficulty: Medium  |  ID: ab-testing
+Design an A/B testing platform supporting experiment assignment, event collection, and statistical analysis.
+20. Design a Job/Task Queue & Worker System
+Difficulty: Medium  |  ID: job-queue
+Design a job queue and worker system for background jobs with dead-letter queues, retries, and priority queues.
+21. Design a Distributed Job Scheduler / Cron Service
+Difficulty: Medium  |  ID: job-scheduler
+Design a distributed job scheduler for microservices with recurring schedules and exactly-once execution.
+22. Design a Multi-Tenant SaaS Platform
+Difficulty: Hard  |  ID: multi-tenant-saas
+Design a multi-tenant SaaS platform with tenant isolation, configuration, noisy neighbor control, and billing.
+23. Design an Authentication & Authorization System
+Difficulty: Medium  |  ID: auth-system
+Design an auth system supporting sessions, JWT, OAuth2/OIDC, RBAC, and multi-factor authentication.
+24. Design a Social Graph Service
+Difficulty: Medium  |  ID: social-graph
+Design a social graph service supporting follows, blocks, friend recommendations, and graph queries at scale.
+25. Design an Online Learning Platform
+Difficulty: Medium  |  ID: learning-platform
+Design an online learning platform with courses, video content, progress tracking, quizzes, and certificates.
+26. Design a ML Model Serving Platform
+Difficulty: Hard  |  ID: ml-model-serving
+Design a machine learning model serving platform with versioned models, canary rollouts, logging, and monitoring.
+27. Design Instagram / Photo-Sharing Platform
+Difficulty: Hard  |  ID: instagram-photo-sharing
+Design a photo-sharing platform like Instagram with uploading images, timelines, stories, media storage, CDN, and basic explore/discovery.
+28. Design WhatsApp Status / Instagram Stories
+Difficulty: Medium  |  ID: whatsapp-stories
+Design an ephemeral content system with 24-hour TTL, view counts, privacy lists, and efficient fan-out.
+29. Design Google Calendar / Scheduling System
+Difficulty: Hard  |  ID: google-calendar
+Design a calendar and scheduling system with events, recurring events, invitations, free/busy lookup, reminders, and cross-time-zone handling.
+30. Design a Friend Recommendation Service
+Difficulty: Hard  |  ID: friend-recommendation
+Design a "people you may know" service using graph data and activity signals, with online/offline computation, ranking, and experimentation hooks.
+31. Design a Bookmarking / Save-for-Later System
+Difficulty: Medium  |  ID: bookmarking-system
+Design a bookmarking system like Pocket with save URLs/items, tags/folders, search, offline sync, deduplication, and recommendation signals.
+32. Design a Configuration Management Service
+Difficulty: Medium  |  ID: config-management
+Design a configuration management service with structured config storage, versioning, validation, rollout/rollback, and per-environment overrides.
+33. Design a CI/CD Pipeline System
+Difficulty: Hard  |  ID: ci-cd-pipeline
+Design a CI/CD pipeline system like GitHub Actions or Jenkins with pipelines, jobs, runners, logs, artifacts, parallelism, secrets, and trigger rules.
+34. Design a Service Discovery System
+Difficulty: Medium  |  ID: service-discovery
+Design a service discovery system with registration, health checks, routing to healthy instances, DNS vs client-side discovery, and caching.
+35. Design a Secrets Management System
+Difficulty: Hard  |  ID: secrets-management
+Design a secrets management system like HashiCorp Vault with secure storage, dynamic credentials, rotation, audit logs, and policies.
+36. Design a Schema Registry for Event Streams
+Difficulty: Medium  |  ID: schema-registry
+Design a schema registry for event streams with topic+schema evolution, compatibility checks, and producer/consumer validation.
+37. Design an Analytics Event Ingestion & Dashboard System
+Difficulty: Hard  |  ID: analytics-ingestion
+Design an analytics event ingestion and real-time dashboard system with frontend SDKs, batching, stream processing, aggregations, and time-series storage.
+38. Design an Ads Serving System
+Difficulty: Hard  |  ID: ads-serving
+Design a simplified ads serving system with campaigns, targeting, selection/ranking, pacing/limits, tracking impressions/clicks, and fraud detection basics.
+39. Design a Trending Topics / Hashtag System
+Difficulty: Medium  |  ID: trending-topics
+Design a trending topics system like Twitter trends with counting events over sliding windows, per-region trends, smoothing, and spam protection.
+40. Design a Recently Viewed / Activity Log System
+Difficulty: Easy  |  ID: recently-viewed
+Design a recently viewed / activity log system with time-ordered per-user activity storage, retention, efficient reads, and privacy/delete handling.
+41. Design Search Autocomplete for Code or Logs
+Difficulty: Medium  |  ID: code-log-autocomplete
+Design a search autocomplete system for a very large corpus of code or logs with prefix queries and ranking by usage/frequency.
+42. Design an Incident Management System
+Difficulty: Hard  |  ID: incident-management
+Design an incident management system like PagerDuty with on-call schedules, alert routing, escalation policies, acknowledgements, and monitoring integrations.
+43. Design a Distributed Tracing System
+Difficulty: Hard  |  ID: distributed-tracing
+Design a distributed tracing system like Jaeger/Zipkin with trace/span model, sampling, storage, query, visualization, and service integration.
+44. Design a Canary Deployment System
+Difficulty: Medium  |  ID: canary-deployment
+Design a canary deployment system with rollout stages, traffic splitting, metrics checks, and auto-rollback.
+45. Design a Backup and Restore Service
+Difficulty: Medium  |  ID: backup-restore
+Design a backup and restore service for databases with snapshots, incremental backups, retention, restore workflows, and consistency guarantees.
+46. Design a Global Feature Kill-Switch System
+Difficulty: Medium  |  ID: feature-kill-switch
+Design a global configuration/feature kill-switch system for fast toggles to disable problematic features across all services with propagation guarantees.
+47. Design the ETA / Routing Service
+Difficulty: Medium  |  ID: eta-routing-service
+Design an ETA and routing service for ride-hailing with distance/time estimation, traffic data integration, and caching.
+48. Design the Surge Pricing Service
+Difficulty: Medium  |  ID: surge-pricing-service
+Design a surge pricing service for ride-hailing with region definition, demand/supply metrics, and pricing updates.
+49. Design a Like / Reaction Service at Scale
+Difficulty: Medium  |  ID: like-reaction-service
+Design a like/reaction service at scale with counters, idempotency, hot keys, and fan-out to analytics.
+50. Design a Comment Service
+Difficulty: Medium  |  ID: comment-service
+Design a comment service with threading, pagination, ranking, and abuse/spam controls.
+51. Design the Promotions / Discount Engine
+Difficulty: Medium  |  ID: promotions-engine
+Design a promotions and discount engine with rule evaluation, stacking rules, and performance optimization.
+52. Design Order State Machine & Event System
+Difficulty: Medium  |  ID: order-state-machine
+Design an order state machine and event system with state transitions, idempotent events, and retries.
+53. Design a Global Rate Limiting Service
+Difficulty: Hard  |  ID: global-rate-limiting
+Design a global rate limiting service with cross-service quotas, APIs, and multi-datacenter sync.
+54. Design a Centralized Audit Logging Service
+Difficulty: Medium  |  ID: centralized-audit-logging
+Design a centralized audit logging service handling high write volume, retention, search, and compliance requirements.
+55. Design a Checkout / Cart System
+Difficulty: Medium  |  ID: checkout-system
+Design an e-commerce checkout system with shopping cart, pricing rules, tax calculation, coupon application, and payment orchestration.
+56. Design an Inventory Management System
+Difficulty: Medium  |  ID: inventory-management
+Design an inventory management system with stock tracking, reservations, warehouse management, reorder triggers, and multi-location inventory.
+57. Design a Recommendation Engine
+Difficulty: Hard  |  ID: recommendation-engine
+Design a general-purpose recommendation engine supporting collaborative filtering, content-based filtering, and hybrid approaches for products, content, or media.
+58. Design a Music Streaming Platform (Spotify)
+Difficulty: Hard  |  ID: spotify-music-streaming
+Design a music streaming platform like Spotify with search, playlists, personalized recommendations, offline mode, and real-time playback across devices.
+
+Low-Level Design (LLD) (21 questions)
+S.No
+Title
+Difficulty
+Tags
+Min
+1
+Design a Parking Lot System
+Easy
+OOD, State Machine, Strategy Pattern
+35
+2
+Design an Elevator Control System
+Medium
+OOD, Scheduling, Strategy Pattern, State Machine
+45
+3
+Design a Vending Machine
+Easy
+OOD, State Pattern, Strategy Pattern
+30
+4
+Design a Meeting Room Scheduler
+Medium
+OOD, Scheduling, Conflict Detection
+40
+5
+Design an Online Movie Ticket Booking
+Medium
+OOD, Booking, Concurrency
+40
+6
+Design a Library Management System
+Easy
+OOD, CRUD, State Machine
+35
+7
+Design a Logger Framework
+Medium
+OOD, Chain of Responsibility, Singleton, Observer
+40
+8
+Design a Rate Limiter Component
+Medium
+OOD, Algorithm, Concurrency, Strategy Pattern
+40
+9
+Design a Concurrent LRU Cache
+Medium
+OOD, Data Structure, Concurrency
+40
+10
+Design a Notification Service
+Medium
+OOD, Strategy Pattern, Template Method, Observer
+40
+11
+Design a Splitwise-like Expense Sharing System
+Medium
+OOD, Algorithm, Strategy Pattern
+45
+12
+Design a Chess / Board Game Engine
+Hard
+OOD, Command Pattern, Strategy Pattern, State Machine
+60
+13
+Design a Pub/Sub Messaging API
+Medium
+OOD, Observer Pattern, Queue, Concurrency
+45
+14
+Design a Configuration Management Service
+Medium
+OOD, Composite Pattern, Observer, Versioning
+40
+15
+Design Order Management Workflows
+Medium
+OOD, State Machine, Event-Driven, Command Pattern
+45
+16
+Design a Tic-Tac-Toe / Card Game Engine
+Easy
+OOD, Template Method, Strategy Pattern, State Machine
+35
+17
+Design a Key-Value Store
+Medium
+OOD, Data Structure, Concurrency, Persistence
+45
+18
+Design a Checkout Flow
+Medium
+OOD, Strategy Pattern, Chain of Responsibility, E-commerce
+40
+19
+Design a Shopping Cart
+Easy
+OOD, Observer Pattern, Strategy Pattern, E-commerce
+30
+20
+Design a Comment System
+Medium
+OOD, Composite Pattern, Iterator, Moderation
+40
+21
+Design a Like / Reaction System
+Easy
+OOD, Observer Pattern, Strategy Pattern, Counters
+30
+
+1. Design a Parking Lot System
+Difficulty: Easy  |  ID: parking-lot
+Design the object-oriented model for a parking lot system supporting multiple floors, vehicle types (car, bike, truck), entry/exit gates, and payment.
+2. Design an Elevator Control System
+Difficulty: Medium  |  ID: elevator-system
+Design the class-level architecture for an elevator control system with multiple elevators, scheduling strategies (SCAN, LOOK), and floor requests.
+3. Design a Vending Machine
+Difficulty: Easy  |  ID: vending-machine
+Design the object model for a vending machine with inventory management, payment processing (coin, card), and state transitions.
+4. Design a Meeting Room Scheduler
+Difficulty: Medium  |  ID: meeting-room-scheduler
+Design a meeting room booking system with conflict detection, recurring meetings, calendar integration, and room resource management.
+5. Design an Online Movie Ticket Booking
+Difficulty: Medium  |  ID: movie-ticket-booking
+Design the class-level model for an online movie ticket booking system with shows, seats, booking, and payment.
+6. Design a Library Management System
+Difficulty: Easy  |  ID: library-management
+Design a library management system with book catalog, member management, loan tracking, reservations, and fine calculation.
+7. Design a Logger Framework
+Difficulty: Medium  |  ID: logger-framework
+Design a logging framework with multiple loggers, appenders/handlers (console, file, network), log levels, formatting, and async logging.
+8. Design a Rate Limiter Component
+Difficulty: Medium  |  ID: rate-limiter-lld
+Design a reusable rate limiter component implementing token bucket and leaky bucket algorithms with thread-safe operations.
+9. Design a Concurrent LRU Cache
+Difficulty: Medium  |  ID: lru-cache-lld
+Design an LRU cache with O(1) get/put operations and thread-safe concurrent access.
+10. Design a Notification Service
+Difficulty: Medium  |  ID: notification-service-lld
+Design the class-level model for a notification service supporting email, SMS, push channels with templates and user preferences.
+11. Design a Splitwise-like Expense Sharing System
+Difficulty: Medium  |  ID: splitwise
+Design an expense sharing system supporting equal, exact, and percentage splits with group management and debt simplification.
+12. Design a Chess / Board Game Engine
+Difficulty: Hard  |  ID: chess-engine
+Design a chess engine with pieces, legal move validation, game state management, check/checkmate detection.
+13. Design a Pub/Sub Messaging API
+Difficulty: Medium  |  ID: pub-sub-api
+Design a publish-subscribe messaging API with topics, subscriptions, message delivery, acknowledgements, and dead-letter handling.
+14. Design a Configuration Management Service
+Difficulty: Medium  |  ID: config-management
+Design a configuration management service with hierarchical config, overrides, versioning, and change notifications.
+15. Design Order Management Workflows
+Difficulty: Medium  |  ID: order-management-lld
+Design the class-level order management system for e-commerce with order states, transitions, events, and workflow orchestration.
+16. Design a Tic-Tac-Toe / Card Game Engine
+Difficulty: Easy  |  ID: game-engine-lld
+Design a generic game engine supporting Tic-Tac-Toe, card games, or similar turn-based games with rules, scoring, and player management.
+17. Design a Key-Value Store
+Difficulty: Medium  |  ID: kv-store-lld
+Design a key-value store with get/put/delete operations, TTL support, persistence, and concurrent access.
+18. Design a Checkout Flow
+Difficulty: Medium  |  ID: checkout-lld
+Design the class-level model for an e-commerce checkout flow with price calculation, discount application, tax computation, and payment processing.
+19. Design a Shopping Cart
+Difficulty: Easy  |  ID: shopping-cart-lld
+Design the object-oriented model for a shopping cart with item management, quantity updates, price calculation, and session/user association.
+20. Design a Comment System
+Difficulty: Medium  |  ID: comment-system-lld
+Design the class-level model for a comment system with threading, pagination, voting, moderation, and spam detection.
+21. Design a Like / Reaction System
+Difficulty: Easy  |  ID: like-reaction-lld
+Design the class-level model for a like/reaction system with multiple reaction types, toggle behavior, count aggregation, and notification triggers.
+
+Database Design (10 questions)
+S.No
+Title
+Difficulty
+Tags
+Min
+1
+Schema for E-Commerce
+Medium
+SQL, Indexing, Transactions, Inventory
+45
+2
+Schema for Social Networking
+Hard
+SQL, Graph, Denormalization, Feed
+60
+3
+Schema for Ride-Hailing
+Hard
+Geospatial, Time-series, SQL, NoSQL
+60
+4
+Schema for Logging / Metrics
+Medium
+Time-series, NoSQL, Partitioning, Rollups
+45
+5
+Schema for Multi-Tenant SaaS
+Hard
+Multi-tenancy, Row-level Security, Partitioning
+60
+6
+Schema for Online Learning Platform
+Medium
+SQL, Progress Tracking, Hierarchical Data
+45
+7
+Schema for Notification System
+Medium
+SQL, Templates, Preferences, Delivery Tracking
+45
+8
+Schema for Banking / Ledger
+Hard
+ACID, Double-entry, Audit, Consistency
+60
+9
+Schema for Feature Flags / Experiments
+Medium
+SQL, Versioning, Targeting, Audit
+40
+10
+SQL vs NoSQL: Product Catalog Comparison
+Medium
+SQL, NoSQL, Document Store, Comparison
+45
+
+1. Schema for E-Commerce
+Difficulty: Medium  |  ID: db-ecommerce
+Design the database schema for an e-commerce platform covering users, products, orders, payments, and inventory with proper indexing and partitioning.
+2. Schema for Social Networking
+Difficulty: Hard  |  ID: db-social-network
+Design the database schema for a social network with users, posts, comments, likes, follows, and news feed generation.
+3. Schema for Ride-Hailing
+Difficulty: Hard  |  ID: db-ride-hailing
+Design the database schema for a ride-hailing service covering riders, drivers, trips, payments, locations, and geospatial queries.
+4. Schema for Logging / Metrics
+Difficulty: Medium  |  ID: db-logging-metrics
+Design the data model for a logging and metrics system with time-series data, retention policies, rollups, and efficient range queries.
+5. Schema for Multi-Tenant SaaS
+Difficulty: Hard  |  ID: db-multi-tenant
+Design the database schema for a multi-tenant SaaS application with tenant isolation, users, roles, settings, and per-tenant configuration.
+6. Schema for Online Learning Platform
+Difficulty: Medium  |  ID: db-learning-platform
+Design the database schema for an online learning platform with courses, lessons, enrollments, progress tracking, and quizzes.
+7. Schema for Notification System
+Difficulty: Medium  |  ID: db-notification
+Design the database schema for a notification system with templates, delivery tracking, user preferences, and multi-channel support.
+8. Schema for Banking / Ledger
+Difficulty: Hard  |  ID: db-banking-ledger
+Design the database schema for a banking system with accounts, double-entry transactions, balances, and audit trails.
+9. Schema for Feature Flags / Experiments
+Difficulty: Medium  |  ID: db-feature-flags
+Design the database schema for a feature flag and experimentation service with targeting rules, rollout percentages, and audit logging.
+10. SQL vs NoSQL: Product Catalog Comparison
+Difficulty: Medium  |  ID: db-sql-vs-nosql
+Design a product catalog schema in both SQL and NoSQL (document store), comparing trade-offs in query flexibility, schema evolution, and performance.
+
+Technical Depth (24 questions)
+S.No
+Title
+Difficulty
+Tags
+Min
+1
+Caching Patterns
+Hard
+Cache, Performance, Distributed Systems
+45
+2
+Messaging Patterns
+Hard
+Messaging, Queue, Reliability
+45
+3
+Consistency Models
+Hard
+Consistency, Distributed Systems, CAP
+45
+4
+Availability & Resiliency
+Hard
+Resiliency, Availability, Fault Tolerance
+45
+5
+Data Stores
+Hard
+Database, NoSQL, SQL, Storage
+50
+6
+Microservices Fundamentals
+Hard
+Microservices, Architecture, Distributed Systems
+50
+7
+Observability
+Medium
+Observability, Monitoring, SRE
+40
+8
+Security Basics
+Medium
+Security, Auth, OAuth
+40
+9
+Deployment & Infrastructure
+Medium
+DevOps, K8s, CI/CD, Deployment
+40
+10
+Large Refactors & Migrations
+Hard
+Migration, Refactoring, Zero Downtime
+50
+11
+Docker & Kubernetes
+Medium
+Docker, Kubernetes, Containers
+45
+12
+Distributed Systems Foundations
+Hard
+Distributed Systems, CAP, Consensus
+60
+13
+Cross-System Design Exercises
+Hard
+Integration, Cross-system, Idempotency
+60
+14
+Kafka & Streaming
+Hard
+Kafka, Streaming, Event-Driven
+60
+15
+ElasticSearch & Search
+Hard
+Search, ElasticSearch, Indexing
+55
+16
+Redis & Caching
+Hard
+Redis, Cache, Data Structures
+55
+17
+Data Stores & Data Modeling Deep Dive
+Hard
+Database, Transactions, Multi-region
+60
+18
+Reliability, Observability & Operations
+Hard
+SRE, Reliability, Incident Management
+55
+19
+Platform, Kubernetes, APIs & Microservices
+Hard
+K8s, API Design, CI/CD, Platform
+60
+20
+Architecture Patterns & Big Picture
+Hard
+Architecture, DDD, CQRS, Event Sourcing
+60
+21
+Microservice Design Patterns
+Hard
+Microservices, Patterns, Architecture
+60
+22
+Aggregator Patterns
+Medium
+Patterns, Distributed Systems, Performance
+35
+23
+High Availability & DR Patterns
+Hard
+HA, DR, Multi-region, Cost
+50
+24
+Essential Distributed Patterns
+Hard
+Patterns, Distributed Systems, Architecture
+55
+
+1. Caching Patterns
+Difficulty: Hard  |  ID: td-caching-patterns
+Master caching strategies: cache-aside, read-through, write-through, write-behind, TTL management, and invalidation strategies for distributed systems.
+2. Messaging Patterns
+Difficulty: Hard  |  ID: td-messaging-patterns
+Deep dive into messaging guarantees: at-least-once vs at-most-once delivery, idempotency, dead-letter queues, and exactly-once semantics.
+3. Consistency Models
+Difficulty: Hard  |  ID: td-consistency
+Understand consistency models: strong vs eventual, read-your-writes, monotonic reads, quorum reads/writes, and linearizability.
+4. Availability & Resiliency
+Difficulty: Hard  |  ID: td-availability-resiliency
+Master resiliency patterns: retries with backoff, circuit breakers, bulkheads, timeouts, hedged requests, and graceful degradation.
+5. Data Stores
+Difficulty: Hard  |  ID: td-data-stores
+When to pick SQL vs NoSQL, and deep understanding of key-value, document, column-family, time-series, and graph databases.
+6. Microservices Fundamentals
+Difficulty: Hard  |  ID: td-microservices
+Service boundaries, sync vs async communication, saga patterns, outbox pattern, and managing distributed data.
+7. Observability
+Difficulty: Medium  |  ID: td-observability
+Logging, metrics, tracing, structured logs, SLOs, error budgets, and building effective dashboards and alerts.
+8. Security Basics
+Difficulty: Medium  |  ID: td-security
+AuthN vs AuthZ, OAuth2, OIDC, secrets management, least privilege, and securing microservices.
+9. Deployment & Infrastructure
+Difficulty: Medium  |  ID: td-deployment
+Blue-green deployments, canary releases, Kubernetes primitives, config management, and rollback strategies.
+10. Large Refactors & Migrations
+Difficulty: Hard  |  ID: td-migrations
+Monolith to microservices, database migrations, re-sharding, and re-architecting critical services with zero downtime.
+11. Docker & Kubernetes
+Difficulty: Medium  |  ID: td-docker-k8s
+Container fundamentals, K8s objects (Deployments, StatefulSets, Services, Ingress, HPA), service mesh, and production operations.
+12. Distributed Systems Foundations
+Difficulty: Hard  |  ID: td-foundations
+CAP theorem, PACELC, consistency models, sharding, replication, leader election, distributed locks, and failure detection.
+13. Cross-System Design Exercises
+Difficulty: Hard  |  ID: td-cross-system
+Take 3-4 systems (feed, payments, notifications) and design data sharing, failover, consistency, and idempotent writes across them.
+14. Kafka & Streaming
+Difficulty: Hard  |  ID: td-kafka-streaming
+Topics, partitions, consumer groups, offsets, rebalancing, compaction, delivery semantics, DLQs, and designing streaming pipelines.
+15. ElasticSearch & Search
+Difficulty: Hard  |  ID: td-elasticsearch
+Indexes, shards, replicas, inverted indexes, write vs query scaling, relevance tuning, and multi-tenant search design.
+16. Redis & Caching
+Difficulty: Hard  |  ID: td-redis-caching
+Redis data structures, eviction policies, stampede protection, rate limiting, distributed locks, and designing cache strategies for real systems.
+17. Data Stores & Data Modeling Deep Dive
+Difficulty: Hard  |  ID: td-data-modeling
+RDBMS internals (indexing, transactions, isolation), NoSQL modeling, multi-region data, and concrete migration plans.
+18. Reliability, Observability & Operations
+Difficulty: Hard  |  ID: td-reliability-ops
+Resilience patterns, observability stack, incident management, on-call, postmortems, and defining SLOs for production systems.
+19. Platform, Kubernetes, APIs & Microservices
+Difficulty: Hard  |  ID: td-platform-k8s-api
+K8s objects, API design (versioning, pagination, idempotency), CI/CD pipelines, and mapping services to infrastructure.
+20. Architecture Patterns & Big Picture
+Difficulty: Hard  |  ID: td-architecture-patterns
+Hexagonal, Clean Architecture, DDD, CQRS, Event Sourcing, multi-tenant platforms, cost and capacity planning.
+21. Microservice Design Patterns
+Difficulty: Hard  |  ID: td-microservice-patterns
+Comprehensive catalog: decomposition, data patterns (saga, outbox, CQRS), communication (BFF, service mesh), resiliency, deployment, and observability patterns.
+22. Aggregator Patterns
+Difficulty: Medium  |  ID: td-aggregator-patterns
+Scatter-Gather, Aggregator, Chained Aggregator, and Hybrid Aggregator patterns for distributed data collection.
+23. High Availability & DR Patterns
+Difficulty: Hard  |  ID: td-ha-dr
+Active-Active (hot-hot), Active-Passive (hot-warm, hot-cold), RPO/RTO analysis, and cost trade-offs across tiers.
+24. Essential Distributed Patterns
+Difficulty: Hard  |  ID: td-other-patterns
+Leader election, sharding, fan-out/fan-in, competing consumers, materialized views, CDN, event-driven architecture, and more.
+
+STAR Stories (20 questions)
+S.No
+Title
+Difficulty
+Tags
+Min
+1
+Lead an Ambitious Project End-to-End
+Hard
+Leadership, Execution, Strategy
+30
+2
+Designed or Re-Architected a Critical System
+Hard
+Architecture, Technical Leadership, Impact
+30
+3
+Disagreed with a Senior Person & Influenced the Outcome
+Hard
+Influence, Conflict, Communication
+25
+4
+Fixed a Serious Production Incident (SEV-1)
+Hard
+Incident Response, Reliability, Postmortem
+30
+5
+Drove a Cross-Team Initiative to Completion
+Hard
+Cross-team, Leadership, Coordination
+30
+6
+Mentored or Grew Other Engineers
+Medium
+Mentorship, People, Growth
+25
+7
+Improved Reliability or Performance of a Key System
+Hard
+Reliability, Performance, SRE
+30
+8
+Simplified or Deleted a Complicated System
+Hard
+Simplification, Technical Debt, Courage
+25
+9
+Made a Wrong Technical Decision & Corrected It
+Medium
+Humility, Learning, Communication
+25
+10
+Balanced Speed vs Quality Under Pressure
+Medium
+Trade-offs, Pragmatism, Delivery
+25
+11
+Influenced a Roadmap or Strategy Beyond Your Team
+Hard
+Strategy, Influence, Vision
+25
+12
+Handled Conflict in the Team & Restored Alignment
+Medium
+Conflict Resolution, Communication, Team
+25
+13
+Introduced a New Engineering Practice & Rolled It Out
+Medium
+Process, Culture, Best Practices
+25
+14
+Worked with Non-Engineering Stakeholders
+Medium
+Stakeholder Management, Communication, Pragmatism
+25
+15
+Handled Under-Performance in Someone You Led
+Hard
+People Management, Difficult Conversations, Growth
+25
+16
+Led During a Period of Change
+Hard
+Change Management, Resilience, Leadership
+25
+17
+Pushed Back on Unrealistic Requirements
+Medium
+Negotiation, Scoping, Pragmatism
+25
+18
+Created Leverage: Automation, Tools, or Frameworks
+Hard
+Productivity, Platform, Leverage
+30
+19
+Worked Across Time Zones & Kept Everyone Aligned
+Medium
+Remote, Communication, Coordination
+20
+20
+Demonstrated Company Values in a Difficult Situation
+Medium
+Values, Ethics, Integrity
+20
+
+1. Lead an Ambitious Project End-to-End
+Difficulty: Hard  |  ID: star-lead-project
+Tell me about a time you led an ambitious project from inception to completion. How did you scope it, get buy-in, execute, and deliver results?
+2. Designed or Re-Architected a Critical System
+Difficulty: Hard  |  ID: star-rearchitect
+Tell me about a time you designed or re-architected a critical system that changed a major KPI (latency, reliability, cost, etc.).
+3. Disagreed with a Senior Person & Influenced the Outcome
+Difficulty: Hard  |  ID: star-disagreed-senior
+Tell me about a time you disagreed strongly with a senior person (manager, director, VP) and influenced the outcome through data and reasoning.
+4. Fixed a Serious Production Incident (SEV-1)
+Difficulty: Hard  |  ID: star-production-incident
+Tell me about a time you fixed a serious production incident (major outage / SEV-1). What did you do during the incident, and what did you change afterwards?
+5. Drove a Cross-Team Initiative to Completion
+Difficulty: Hard  |  ID: star-cross-team
+Tell me about a time you drove a cross-team initiative (multiple orgs or services) to completion despite organizational complexity.
+6. Mentored or Grew Other Engineers
+Difficulty: Medium  |  ID: star-mentored
+Tell me about a time you mentored or grew other engineers — helped someone reach the next level or significantly improve their performance.
+7. Improved Reliability or Performance of a Key System
+Difficulty: Hard  |  ID: star-reliability
+Tell me about a time you improved reliability or performance of a key system — SLOs, latency, error rate, or availability.
+8. Simplified or Deleted a Complicated System
+Difficulty: Hard  |  ID: star-simplified
+Tell me about a time you simplified or deleted a complicated system or process that everyone was afraid to touch.
+9. Made a Wrong Technical Decision & Corrected It
+Difficulty: Medium  |  ID: star-wrong-decision
+Tell me about a time you made a wrong technical decision and how you detected, corrected, and communicated it.
+10. Balanced Speed vs Quality Under Pressure
+Difficulty: Medium  |  ID: star-speed-quality
+Tell me about a time you balanced speed vs quality under pressure — a launch deadline vs technical debt trade-off.
+11. Influenced a Roadmap or Strategy Beyond Your Team
+Difficulty: Hard  |  ID: star-roadmap
+Tell me about a time you influenced a roadmap or strategy beyond your immediate team — shaped org-level priorities or direction.
+12. Handled Conflict in the Team & Restored Alignment
+Difficulty: Medium  |  ID: star-team-conflict
+Tell me about a time you handled conflict in the team (between engineers, or engineering vs PM) and restored alignment.
+13. Introduced a New Engineering Practice & Rolled It Out
+Difficulty: Medium  |  ID: star-new-practice
+Tell me about a time you introduced a new engineering practice (design docs, RFCs, testing, observability) and rolled it out across the team or org.
+14. Worked with Non-Engineering Stakeholders
+Difficulty: Medium  |  ID: star-non-eng-stakeholders
+Tell me about a time you worked with non-engineering stakeholders (PM, legal, security, ops) and navigated competing constraints.
+15. Handled Under-Performance in Someone You Led
+Difficulty: Hard  |  ID: star-underperformance
+Tell me about a time you handled under-performance or misalignment in someone you were mentoring or unofficially leading.
+16. Led During a Period of Change
+Difficulty: Hard  |  ID: star-period-of-change
+Tell me about a time you led during a period of change — org reorg, tech stack migration, resource cuts, or major pivot.
+17. Pushed Back on Unrealistic Requirements
+Difficulty: Medium  |  ID: star-pushback-requirements
+Tell me about a time you pushed back on unrealistic requirements and found a better-scoped solution that still met the business need.
+18. Created Leverage: Automation, Tools, or Frameworks
+Difficulty: Hard  |  ID: star-leverage
+Tell me about a time you created leverage — automation, tools, or frameworks that made many engineers more productive.
+19. Worked Across Time Zones & Kept Everyone Aligned
+Difficulty: Medium  |  ID: star-timezone
+Tell me about a time you worked across time zones or multiple offices and kept everyone aligned on a shared goal.
+20. Demonstrated Company Values in a Difficult Situation
+Difficulty: Medium  |  ID: star-company-values
+Tell me about a time you demonstrated company values (customer focus, ownership, integrity, inclusion) in a difficult situation where it would have been easier to take a shortcut.
+
+DSA: Two Pointers (29 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+3
+Longest Substring Without Repeating Characters
+LeetCode
+Medium
+two-pointers, sliding-window
+2
+11
+Container With Most Water
+LeetCode
+Medium
+two-pointers, greedy
+3
+15
+3Sum
+LeetCode
+Medium
+two-pointers, sorting
+4
+16
+3Sum Closest
+LeetCode
+Medium
+two-pointers, sorting
+5
+18
+4Sum
+LeetCode
+Medium
+two-pointers, sorting
+6
+19
+Remove Nth Node From End of List
+LeetCode
+Medium
+two-pointers, linked-list
+7
+26
+Remove Duplicates from Sorted Array
+LeetCode
+Easy
+two-pointers, array
+8
+27
+Remove Element
+LeetCode
+Easy
+two-pointers, array
+9
+42
+Trapping Rain Water
+LeetCode
+Hard
+two-pointers, stack, dp
+10
+75
+Sort Colors
+LeetCode
+Medium
+two-pointers, sorting
+11
+76
+Minimum Window Substring
+LeetCode
+Hard
+two-pointers, sliding-window
+12
+80
+Remove Duplicates from Sorted Array II
+LeetCode
+Medium
+two-pointers, array
+13
+125
+Valid Palindrome
+LeetCode
+Easy
+two-pointers, string
+14
+141
+Linked List Cycle
+LeetCode
+Easy
+two-pointers, linked-list
+15
+167
+Two Sum II - Input Array Is Sorted
+LeetCode
+Medium
+two-pointers, array
+16
+283
+Move Zeroes
+LeetCode
+Easy
+two-pointers, array
+17
+345
+Reverse Vowels of a String
+LeetCode
+Easy
+two-pointers, string
+18
+876
+Middle of the Linked List
+LeetCode
+Easy
+two-pointers, linked-list
+19
+977
+Squares of a Sorted Array
+LeetCode
+Easy
+two-pointers, array
+20
+1099
+Two Sum Less Than K
+LeetCode
+Easy
+two-pointers, sorting
+21
+1208
+Get Equal Substrings Within Budget
+LeetCode
+Medium
+two-pointers, sliding-window
+22
+1346
+Check If N and Its Double Exist
+LeetCode
+Easy
+two-pointers, hash-table
+23
+-
+Find Merge Point of Two Lists
+HackerRank
+Easy
+two-pointers, linked-list
+24
+-
+Linked Lists: Detect a Cycle
+HackerRank
+Easy
+two-pointers, linked-list
+25
+-
+Compare Two Linked Lists
+HackerRank
+Easy
+two-pointers, linked-list
+26
+-
+Closest Numbers
+HackerRank
+Easy
+two-pointers, sorting
+27
+-
+The Pairs
+HackerRank
+Medium
+two-pointers, hash-table
+28
+-
+Array Manipulation
+HackerRank
+Hard
+two-pointers, prefix-sum
+29
+-
+Counting Valleys
+HackerRank
+Easy
+two-pointers, traversal
+
+DSA: Hash Maps & Sets (29 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+1
+Two Sum
+LeetCode
+Easy
+hash-table, array
+2
+36
+Valid Sudoku
+LeetCode
+Medium
+hash-table, matrix
+3
+49
+Group Anagrams
+LeetCode
+Medium
+hash-table, string, sorting
+4
+217
+Contains Duplicate
+LeetCode
+Easy
+hash-table, array
+5
+219
+Contains Duplicate II
+LeetCode
+Easy
+hash-table, sliding-window
+6
+220
+Contains Duplicate III
+LeetCode
+Hard
+hash-table, sliding-window, sorting
+7
+242
+Valid Anagram
+LeetCode
+Easy
+hash-table, string
+8
+347
+Top K Frequent Elements
+LeetCode
+Medium
+hash-table, heap, sorting
+9
+383
+Ransom Note
+LeetCode
+Easy
+hash-table, string
+10
+387
+First Unique Character in a String
+LeetCode
+Easy
+hash-table, string
+11
+451
+Sort Characters By Frequency
+LeetCode
+Medium
+hash-table, sorting
+12
+594
+Longest Harmonious Subsequence
+LeetCode
+Easy
+hash-table, sorting
+13
+705
+Design HashSet
+LeetCode
+Easy
+hash-table, design
+14
+706
+Design HashMap
+LeetCode
+Easy
+hash-table, design
+15
+771
+Jewels and Stones
+LeetCode
+Easy
+hash-table, string
+16
+953
+Verifying an Alien Dictionary
+LeetCode
+Easy
+hash-table, string
+17
+128
+Longest Consecutive Sequence
+LeetCode
+Medium
+hash-table, union-find
+18
+1207
+Unique Number of Occurrences
+LeetCode
+Easy
+hash-table, array
+19
+1657
+Determine if Two Strings Are Close
+LeetCode
+Medium
+hash-table, string, sorting
+20
+-
+Two Strings
+HackerRank
+Easy
+hash-table, string
+21
+-
+Sherlock and Anagrams
+HackerRank
+Medium
+hash-table, string
+22
+-
+Frequency Queries
+HackerRank
+Medium
+hash-table
+23
+-
+Count Triplets
+HackerRank
+Medium
+hash-table
+24
+-
+Hash Tables: Ransom Note
+HackerRank
+Easy
+hash-table, string
+25
+-
+Hash Tables: Ice Cream Parlour
+HackerRank
+Medium
+hash-table
+26
+-
+Weighted Uniform Strings
+HackerRank
+Easy
+hash-table, string
+27
+-
+Pairs
+HackerRank
+Medium
+hash-table
+28
+-
+Sparse Arrays
+HackerRank
+Medium
+hash-table, string
+29
+-
+No Prefix Set
+HackerRank
+Hard
+hash-table, trie
+
+DSA: Linked Lists (35 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+2
+Add Two Numbers
+LeetCode
+Medium
+linked-list, math
+2
+19
+Remove Nth Node From End of List
+LeetCode
+Medium
+linked-list, two-pointers
+3
+21
+Merge Two Sorted Lists
+LeetCode
+Easy
+linked-list, recursion
+4
+24
+Swap Nodes in Pairs
+LeetCode
+Medium
+linked-list, recursion
+5
+61
+Rotate List
+LeetCode
+Medium
+linked-list
+6
+82
+Remove Duplicates from Sorted List II
+LeetCode
+Medium
+linked-list
+7
+83
+Remove Duplicates from Sorted List
+LeetCode
+Easy
+linked-list
+8
+86
+Partition List
+LeetCode
+Medium
+linked-list
+9
+92
+Reverse Linked List II
+LeetCode
+Medium
+linked-list
+10
+141
+Linked List Cycle
+LeetCode
+Easy
+linked-list, two-pointers
+11
+142
+Linked List Cycle II
+LeetCode
+Medium
+linked-list, two-pointers
+12
+143
+Reorder List
+LeetCode
+Medium
+linked-list
+13
+147
+Insertion Sort List
+LeetCode
+Medium
+linked-list, sorting
+14
+148
+Sort List
+LeetCode
+Medium
+linked-list, sorting, merge-sort
+15
+160
+Intersection of Two Linked Lists
+LeetCode
+Easy
+linked-list, two-pointers
+16
+203
+Remove Linked List Elements
+LeetCode
+Easy
+linked-list
+17
+206
+Reverse Linked List
+LeetCode
+Easy
+linked-list, recursion
+18
+234
+Palindrome Linked List
+LeetCode
+Easy
+linked-list, two-pointers
+19
+237
+Delete Node in a Linked List
+LeetCode
+Medium
+linked-list
+20
+328
+Odd Even Linked List
+LeetCode
+Medium
+linked-list
+21
+445
+Add Two Numbers II
+LeetCode
+Medium
+linked-list, stack
+22
+725
+Split Linked List in Parts
+LeetCode
+Medium
+linked-list
+23
+876
+Middle of the Linked List
+LeetCode
+Easy
+linked-list, two-pointers
+24
+138
+Copy List with Random Pointer
+LeetCode
+Medium
+linked-list, hash-table
+25
+-
+Print the Elements of a Linked List
+HackerRank
+Easy
+linked-list
+26
+-
+Insert a Node at the Tail of a Linked List
+HackerRank
+Easy
+linked-list
+27
+-
+Insert a Node at the Head of a Linked List
+HackerRank
+Easy
+linked-list
+28
+-
+Insert a Node at a Specific Position
+HackerRank
+Easy
+linked-list
+29
+-
+Delete a Node
+HackerRank
+Easy
+linked-list
+30
+-
+Compare Two Linked Lists
+HackerRank
+Easy
+linked-list
+31
+-
+Get Node Value
+HackerRank
+Easy
+linked-list
+32
+-
+Reverse a Linked List
+HackerRank
+Easy
+linked-list
+33
+-
+Find Merge Point of Two Lists
+HackerRank
+Easy
+linked-list
+34
+-
+Detect a Cycle
+HackerRank
+Medium
+linked-list
+35
+-
+Remove Duplicates from Linked List
+HackerRank
+Easy
+linked-list
+
+DSA: Fast & Slow Pointers (12 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+141
+Linked List Cycle
+LeetCode
+Easy
+fast-slow, linked-list
+2
+142
+Linked List Cycle II
+LeetCode
+Medium
+fast-slow, linked-list
+3
+876
+Middle of the Linked List
+LeetCode
+Easy
+fast-slow, linked-list
+4
+234
+Palindrome Linked List
+LeetCode
+Easy
+fast-slow, linked-list
+5
+202
+Happy Number
+LeetCode
+Easy
+fast-slow, math
+6
+160
+Intersection of Two Linked Lists
+LeetCode
+Easy
+fast-slow, linked-list
+7
+19
+Remove Nth Node From End of List
+LeetCode
+Medium
+fast-slow, linked-list
+8
+61
+Rotate List
+LeetCode
+Medium
+fast-slow, linked-list
+9
+-
+Detect a Cycle (Linked List)
+HackerRank
+Easy
+fast-slow, linked-list
+10
+-
+Find Merge Point of Two Lists
+HackerRank
+Easy
+fast-slow, linked-list
+11
+-
+Get Node Value from Tail
+HackerRank
+Easy
+fast-slow, linked-list
+12
+-
+Compare Two Linked Lists
+HackerRank
+Easy
+fast-slow, linked-list
+
+DSA: Sliding Window (18 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+3
+Longest Substring Without Repeating Characters
+LeetCode
+Medium
+sliding-window, hash-table
+2
+30
+Substring with Concatenation of All Words
+LeetCode
+Hard
+sliding-window, hash-table
+3
+76
+Minimum Window Substring
+LeetCode
+Hard
+sliding-window, hash-table
+4
+209
+Minimum Size Subarray Sum
+LeetCode
+Medium
+sliding-window, array
+5
+239
+Sliding Window Maximum
+LeetCode
+Hard
+sliding-window, deque
+6
+438
+Find All Anagrams in a String
+LeetCode
+Medium
+sliding-window, hash-table
+7
+567
+Permutation in String
+LeetCode
+Medium
+sliding-window, hash-table
+8
+643
+Maximum Average Subarray I
+LeetCode
+Easy
+sliding-window, array
+9
+713
+Subarray Product Less Than K
+LeetCode
+Medium
+sliding-window, array
+10
+727
+Minimum Window Subsequence
+LeetCode
+Hard
+sliding-window, dp
+11
+1100
+Find K-Length Substrings With No Repeated Characters
+LeetCode
+Medium
+sliding-window, hash-table
+12
+1208
+Get Equal Substrings Within Budget
+LeetCode
+Medium
+sliding-window
+13
+1456
+Maximum Number of Vowels in a Substring of Given Length
+LeetCode
+Medium
+sliding-window, string
+14
+-
+Maximum Subarray Sum
+HackerRank
+Medium
+sliding-window
+15
+-
+Subarray Division
+HackerRank
+Easy
+sliding-window
+16
+-
+The Maximum Subarray
+HackerRank
+Medium
+sliding-window, dp
+17
+-
+Counting Valleys
+HackerRank
+Easy
+sliding-window
+18
+-
+Minimum Swaps
+HackerRank
+Medium
+sliding-window
+
+DSA: Binary Search (26 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+33
+Search in Rotated Sorted Array
+LeetCode
+Medium
+binary-search, array
+2
+34
+Find First and Last Position of Element in Sorted Array
+LeetCode
+Medium
+binary-search, array
+3
+35
+Search Insert Position
+LeetCode
+Easy
+binary-search
+4
+69
+Sqrt(x)
+LeetCode
+Easy
+binary-search, math
+5
+74
+Search a 2D Matrix
+LeetCode
+Medium
+binary-search, matrix
+6
+240
+Search a 2D Matrix II
+LeetCode
+Medium
+binary-search, matrix
+7
+278
+First Bad Version
+LeetCode
+Easy
+binary-search
+8
+287
+Find the Duplicate Number
+LeetCode
+Medium
+binary-search, two-pointers
+9
+540
+Single Element in a Sorted Array
+LeetCode
+Medium
+binary-search
+10
+704
+Binary Search
+LeetCode
+Easy
+binary-search
+11
+852
+Peak Index in a Mountain Array
+LeetCode
+Medium
+binary-search
+12
+1095
+Find in Mountain Array
+LeetCode
+Hard
+binary-search
+13
+153
+Find Minimum in Rotated Sorted Array
+LeetCode
+Medium
+binary-search
+14
+154
+Find Minimum in Rotated Sorted Array II
+LeetCode
+Hard
+binary-search
+15
+162
+Find Peak Element
+LeetCode
+Medium
+binary-search
+16
+167
+Two Sum II - Input Array Is Sorted
+LeetCode
+Medium
+binary-search, two-pointers
+17
+410
+Split Array Largest Sum
+LeetCode
+Hard
+binary-search, dp
+18
+719
+Find K-th Smallest Pair Distance
+LeetCode
+Hard
+binary-search, sorting
+19
+981
+Time Based Key-Value Store
+LeetCode
+Medium
+binary-search, design
+20
+1283
+Find the Smallest Divisor Given a Threshold
+LeetCode
+Medium
+binary-search
+21
+-
+Binary Search
+HackerRank
+Easy
+binary-search
+22
+-
+Ice Cream Parlour
+HackerRank
+Medium
+binary-search
+23
+-
+Search in Sorted Array
+HackerRank
+Easy
+binary-search
+24
+-
+Sherlock and Array
+HackerRank
+Easy
+binary-search
+25
+-
+Minimum Time Required
+HackerRank
+Medium
+binary-search
+26
+-
+Find the Median
+HackerRank
+Medium
+binary-search, sorting
+
+DSA: Stacks (19 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+20
+Valid Parentheses
+LeetCode
+Easy
+stack, string
+2
+32
+Longest Valid Parentheses
+LeetCode
+Hard
+stack, dp
+3
+71
+Simplify Path
+LeetCode
+Medium
+stack, string
+4
+150
+Evaluate Reverse Polish Notation
+LeetCode
+Medium
+stack, math
+5
+155
+Min Stack
+LeetCode
+Medium
+stack, design
+6
+385
+Mini Parser
+LeetCode
+Medium
+stack, string
+7
+496
+Next Greater Element I
+LeetCode
+Easy
+stack, hash-table
+8
+503
+Next Greater Element II
+LeetCode
+Medium
+stack
+9
+682
+Baseball Game
+LeetCode
+Easy
+stack
+10
+739
+Daily Temperatures
+LeetCode
+Medium
+stack, monotonic-stack
+11
+901
+Online Stock Span
+LeetCode
+Medium
+stack, design
+12
+946
+Validate Stack Sequences
+LeetCode
+Medium
+stack
+13
+1249
+Minimum Remove to Make Valid Parentheses
+LeetCode
+Medium
+stack, string
+14
+856
+Score of Parentheses
+LeetCode
+Medium
+stack
+15
+1856
+Maximum Subarray Min-Product
+LeetCode
+Medium
+stack, monotonic-stack
+16
+-
+Equal Stacks
+HackerRank
+Easy
+stack
+17
+-
+Balanced Brackets
+HackerRank
+Medium
+stack
+18
+-
+Largest Rectangle in Histogram
+HackerRank
+Medium
+stack, monotonic-stack
+19
+-
+Stock Span Problem
+HackerRank
+Medium
+stack
+
+DSA: Heaps & Priority Queues (23 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+215
+Kth Largest Element in an Array
+LeetCode
+Medium
+heap, sorting
+2
+347
+Top K Frequent Elements
+LeetCode
+Medium
+heap, hash-table
+3
+1046
+Last Stone Weight
+LeetCode
+Easy
+heap
+4
+875
+Koko Eating Bananas
+LeetCode
+Medium
+heap, binary-search
+5
+373
+Find K Pairs with Smallest Sums
+LeetCode
+Medium
+heap
+6
+128
+Longest Consecutive Sequence
+LeetCode
+Medium
+heap, hash-table
+7
+295
+Find Median from Data Stream
+LeetCode
+Hard
+heap, design
+8
+239
+Sliding Window Maximum
+LeetCode
+Hard
+heap, deque
+9
+852
+Peak Index in a Mountain Array
+LeetCode
+Medium
+heap, binary-search
+10
+703
+Kth Largest Element in a Stream
+LeetCode
+Easy
+heap, design
+11
+857
+Minimum Cost to Hire K Workers
+LeetCode
+Hard
+heap, greedy
+12
+973
+K Closest Points to Origin
+LeetCode
+Medium
+heap, sorting
+13
+-
+QHEAP1
+HackerRank
+Easy
+heap
+14
+-
+Jesse and Cookies
+HackerRank
+Easy
+heap
+15
+-
+Find the Running Median
+HackerRank
+Hard
+heap
+16
+-
+Play with Median
+HackerRank
+Hard
+heap
+17
+-
+Connect the Ropes
+HackerRank
+Medium
+heap, greedy
+18
+-
+K-th Largest Element
+HackerRank
+Medium
+heap
+19
+-
+Sliding Window Maximum
+HackerRank
+Hard
+heap, deque
+20
+-
+Median Updates
+HackerRank
+Hard
+heap
+21
+-
+Minimize the Sum
+HackerRank
+Medium
+heap, greedy
+22
+-
+Merge K Sorted Lists
+HackerRank
+Hard
+heap, linked-list
+23
+-
+Huffman Encoding
+HackerRank
+Medium
+heap, greedy
+
+DSA: Intervals (15 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+56
+Merge Intervals
+LeetCode
+Medium
+intervals, sorting
+2
+57
+Insert Interval
+LeetCode
+Medium
+intervals
+3
+436
+Find Right Interval
+LeetCode
+Medium
+intervals, binary-search
+4
+435
+Non-overlapping Intervals
+LeetCode
+Medium
+intervals, greedy
+5
+986
+Interval List Intersections
+LeetCode
+Medium
+intervals, two-pointers
+6
+1229
+Meeting Scheduler
+LeetCode
+Medium
+intervals, sorting
+7
+1288
+Remove Covered Intervals
+LeetCode
+Medium
+intervals, sorting
+8
+252
+Meeting Rooms
+LeetCode
+Easy
+intervals, sorting
+9
+253
+Meeting Rooms II
+LeetCode
+Medium
+intervals, heap
+10
+679
+24 Game
+LeetCode
+Hard
+intervals, backtracking
+11
+-
+Interval Selection
+HackerRank
+Medium
+intervals, greedy
+12
+-
+Investible Periods
+HackerRank
+Medium
+intervals
+13
+-
+Maximum Number of Activities
+HackerRank
+Medium
+intervals, greedy
+14
+-
+To Heap or Not to Heap
+HackerRank
+Medium
+intervals, heap
+15
+-
+Jesse and Cookies (Heap Based)
+HackerRank
+Easy
+intervals, heap
+
+DSA: Prefix Sums (13 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+560
+Subarray Sum Equals K
+LeetCode
+Medium
+prefix-sum, hash-table
+2
+303
+Range Sum Query - Immutable
+LeetCode
+Easy
+prefix-sum
+3
+523
+Continuous Subarray Sum
+LeetCode
+Medium
+prefix-sum, hash-table
+4
+525
+Contiguous Array
+LeetCode
+Medium
+prefix-sum, hash-table
+5
+712
+Minimum ASCII Delete Sum for Two Strings
+LeetCode
+Medium
+prefix-sum, dp
+6
+974
+Subarray Sums Divisible by K
+LeetCode
+Medium
+prefix-sum, hash-table
+7
+862
+Shortest Subarray with Sum at Least K
+LeetCode
+Hard
+prefix-sum, deque
+8
+930
+Binary Subarrays With Sum
+LeetCode
+Medium
+prefix-sum, sliding-window
+9
+-
+Prefix Scores
+HackerRank
+Medium
+prefix-sum
+10
+-
+Array Manipulation
+HackerRank
+Hard
+prefix-sum
+11
+-
+Maximum Prefix Sum
+HackerRank
+Medium
+prefix-sum
+12
+-
+Crush (Array Manipulation)
+HackerRank
+Hard
+prefix-sum
+13
+-
+Subarray Sum Equals K
+HackerRank
+Medium
+prefix-sum, hash-table
+
+DSA: Trees (22 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+104
+Maximum Depth of Binary Tree
+LeetCode
+Easy
+tree, dfs
+2
+100
+Same Tree
+LeetCode
+Easy
+tree, dfs
+3
+101
+Symmetric Tree
+LeetCode
+Easy
+tree, dfs, bfs
+4
+110
+Balanced Binary Tree
+LeetCode
+Easy
+tree, dfs
+5
+236
+Lowest Common Ancestor of a Binary Tree
+LeetCode
+Medium
+tree, dfs
+6
+270
+Closest Binary Search Tree Value
+LeetCode
+Easy
+tree, binary-search
+7
+124
+Binary Tree Maximum Path Sum
+LeetCode
+Hard
+tree, dfs
+8
+230
+Kth Smallest Element in a BST
+LeetCode
+Medium
+tree, dfs
+9
+314
+Binary Tree Vertical Order Traversal
+LeetCode
+Medium
+tree, bfs
+10
+105
+Construct Binary Tree from Preorder and Inorder Traversal
+LeetCode
+Medium
+tree, divide-conquer
+11
+863
+All Nodes Distance K in Binary Tree
+LeetCode
+Medium
+tree, bfs, dfs
+12
+297
+Serialize and Deserialize Binary Tree
+LeetCode
+Hard
+tree, design
+13
+298
+Binary Tree Longest Consecutive Sequence
+LeetCode
+Medium
+tree, dfs
+14
+654
+Maximum Binary Tree
+LeetCode
+Medium
+tree, divide-conquer
+15
+-
+Height of a Binary Tree
+HackerRank
+Easy
+tree
+16
+-
+Top View
+HackerRank
+Medium
+tree, bfs
+17
+-
+Binary Tree Nodes
+HackerRank
+Medium
+tree
+18
+-
+Lowest Common Ancestor
+HackerRank
+Medium
+tree
+19
+-
+Binary Search Tree: Insertion
+HackerRank
+Easy
+tree, bst
+20
+-
+Is This a Binary Search Tree
+HackerRank
+Medium
+tree, bst
+21
+-
+Swap Nodes
+HackerRank
+Medium
+tree
+22
+-
+Binary Tree Level Order Traversal
+HackerRank
+Easy
+tree, bfs
+
+DSA: Tries (11 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+208
+Implement Trie (Prefix Tree)
+LeetCode
+Medium
+trie, design
+2
+14
+Longest Common Prefix
+LeetCode
+Easy
+trie, string
+3
+212
+Word Search II
+LeetCode
+Hard
+trie, backtracking
+4
+648
+Replace Words
+LeetCode
+Medium
+trie, hash-table
+5
+1268
+Search Suggestions System
+LeetCode
+Medium
+trie, sorting
+6
+720
+Longest Word in Dictionary
+LeetCode
+Medium
+trie, hash-table
+7
+211
+Design Add and Search Words Data Structure
+LeetCode
+Medium
+trie, design
+8
+676
+Implement Magic Dictionary
+LeetCode
+Medium
+trie
+9
+677
+Map Sum Pairs
+LeetCode
+Medium
+trie, design
+10
+1032
+Stream of Characters
+LeetCode
+Hard
+trie, design
+11
+-
+Tries: Contacts
+HackerRank
+Medium
+trie
+
+DSA: Graphs (26 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+200
+Number of Islands
+LeetCode
+Medium
+graph, bfs, dfs
+2
+133
+Clone Graph
+LeetCode
+Medium
+graph, dfs, bfs
+3
+207
+Course Schedule
+LeetCode
+Medium
+graph, topological-sort
+4
+210
+Course Schedule II
+LeetCode
+Medium
+graph, topological-sort
+5
+261
+Graph Valid Tree
+LeetCode
+Medium
+graph, union-find
+6
+547
+Number of Provinces
+LeetCode
+Medium
+graph, union-find, dfs
+7
+329
+Longest Increasing Path in a Matrix
+LeetCode
+Hard
+graph, dfs, dp
+8
+684
+Redundant Connection
+LeetCode
+Medium
+graph, union-find
+9
+785
+Is Graph Bipartite?
+LeetCode
+Medium
+graph, bfs, dfs
+10
+743
+Network Delay Time
+LeetCode
+Medium
+graph, dijkstra
+11
+994
+Rotting Oranges
+LeetCode
+Medium
+graph, bfs
+12
+1325
+Delete Leaves With a Given Value
+LeetCode
+Medium
+graph, tree, dfs
+13
+1192
+Critical Connections in a Network
+LeetCode
+Hard
+graph, dfs
+14
+1135
+Connecting Cities With Minimum Cost
+LeetCode
+Medium
+graph, mst
+15
+797
+All Paths From Source to Target
+LeetCode
+Medium
+graph, dfs, backtracking
+16
+1466
+Reorder Routes to Make All Paths Lead to the City Zero
+LeetCode
+Medium
+graph, dfs
+17
+-
+BFS: Shortest Reach
+HackerRank
+Medium
+graph, bfs
+18
+-
+DFS: Connected Cell in a Grid
+HackerRank
+Medium
+graph, dfs
+19
+-
+Roads and Libraries
+HackerRank
+Medium
+graph, union-find
+20
+-
+Journey to the Moon
+HackerRank
+Medium
+graph, union-find
+21
+-
+Synchronous Shopping
+HackerRank
+Hard
+graph, dijkstra
+22
+-
+Subset Component
+HackerRank
+Hard
+graph, bit-manipulation
+23
+-
+Frog in Maze
+HackerRank
+Hard
+graph, bfs
+24
+-
+Find the Nearest Clone
+HackerRank
+Medium
+graph, bfs
+25
+-
+Even Tree
+HackerRank
+Medium
+graph, dfs
+26
+-
+Connected Cell in a Tree
+HackerRank
+Medium
+graph, dfs
+
+DSA: Backtracking (18 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+17
+Letter Combinations of a Phone Number
+LeetCode
+Medium
+backtracking, string
+2
+22
+Generate Parentheses
+LeetCode
+Medium
+backtracking, string
+3
+46
+Permutations
+LeetCode
+Medium
+backtracking, array
+4
+47
+Permutations II
+LeetCode
+Medium
+backtracking, array
+5
+78
+Subsets
+LeetCode
+Medium
+backtracking, array
+6
+79
+Word Search
+LeetCode
+Medium
+backtracking, matrix
+7
+90
+Subsets II
+LeetCode
+Medium
+backtracking, array
+8
+131
+Palindrome Partitioning
+LeetCode
+Medium
+backtracking, string, dp
+9
+139
+Word Break
+LeetCode
+Medium
+backtracking, dp
+10
+291
+Word Pattern II
+LeetCode
+Medium
+backtracking, string
+11
+37
+Sudoku Solver
+LeetCode
+Hard
+backtracking, matrix
+12
+51
+N-Queens
+LeetCode
+Hard
+backtracking
+13
+52
+N-Queens II
+LeetCode
+Hard
+backtracking
+14
+-
+Recursion: Fibonacci Numbers
+HackerRank
+Easy
+backtracking, recursion
+15
+-
+Recursion: Davis Staircase
+HackerRank
+Medium
+backtracking, recursion
+16
+-
+Crossword Puzzle
+HackerRank
+Medium
+backtracking
+17
+-
+Recursive Digit Sum
+HackerRank
+Medium
+backtracking, recursion
+18
+-
+Backtracking Quiz Problem
+HackerRank
+Medium
+backtracking
+
+DSA: Dynamic Programming (28 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+53
+Maximum Subarray
+LeetCode
+Medium
+dp, array
+2
+152
+Maximum Product Subarray
+LeetCode
+Medium
+dp, array
+3
+70
+Climbing Stairs
+LeetCode
+Easy
+dp
+4
+198
+House Robber
+LeetCode
+Medium
+dp
+5
+300
+Longest Increasing Subsequence
+LeetCode
+Medium
+dp, binary-search
+6
+322
+Coin Change
+LeetCode
+Medium
+dp
+7
+416
+Partition Equal Subset Sum
+LeetCode
+Medium
+dp
+8
+115
+Distinct Subsequences
+LeetCode
+Hard
+dp, string
+9
+10
+Regular Expression Matching
+LeetCode
+Hard
+dp, string
+10
+72
+Edit Distance
+LeetCode
+Medium
+dp, string
+11
+1312
+Minimum Insertion Steps to Make a String Palindrome
+LeetCode
+Hard
+dp, string
+12
+739
+Daily Temperatures
+LeetCode
+Medium
+dp, stack
+13
+1155
+Number of Dice Rolls With Target Sum
+LeetCode
+Medium
+dp
+14
+120
+Triangle
+LeetCode
+Medium
+dp, array
+15
+62
+Unique Paths
+LeetCode
+Medium
+dp, math
+16
+139
+Word Break
+LeetCode
+Medium
+dp, string
+17
+1289
+Minimum Falling Path Sum II
+LeetCode
+Hard
+dp, matrix
+18
+1525
+Number of Good Ways to Split a String
+LeetCode
+Medium
+dp, string
+19
+-
+Max Array Sum
+HackerRank
+Medium
+dp
+20
+-
+The Coin Change Problem
+HackerRank
+Medium
+dp
+21
+-
+Sherlock and Cost
+HackerRank
+Medium
+dp
+22
+-
+Candies
+HackerRank
+Medium
+dp
+23
+-
+Longest Common Subsequence
+HackerRank
+Medium
+dp, string
+24
+-
+Equal
+HackerRank
+Medium
+dp
+25
+-
+Substring Diff
+HackerRank
+Medium
+dp, string
+26
+-
+Fibonacci Modified
+HackerRank
+Medium
+dp
+27
+-
+Abbreviation
+HackerRank
+Medium
+dp, string
+28
+-
+Interval Selection
+HackerRank
+Medium
+dp, greedy
+
+DSA: Greedy (10 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+55
+Jump Game
+LeetCode
+Medium
+greedy, array
+2
+122
+Best Time to Buy and Sell Stock II
+LeetCode
+Medium
+greedy, array
+3
+435
+Non-overlapping Intervals
+LeetCode
+Medium
+greedy, intervals
+4
+452
+Minimum Number of Arrows to Burst Balloons
+LeetCode
+Medium
+greedy, intervals
+5
+621
+Task Scheduler
+LeetCode
+Medium
+greedy, heap
+6
+376
+Wiggle Subsequence
+LeetCode
+Medium
+greedy, dp
+7
+134
+Gas Station
+LeetCode
+Medium
+greedy
+8
+763
+Partition Labels
+LeetCode
+Medium
+greedy, hash-table
+9
+407
+Trapping Rain Water II
+LeetCode
+Hard
+greedy, heap, bfs
+10
+135
+Candy
+LeetCode
+Hard
+greedy, array
+
+DSA: Sort & Search (60 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+704
+Binary Search
+LeetCode
+Easy
+sorting, binary-search
+2
+33
+Search in Rotated Sorted Array
+LeetCode
+Medium
+sorting, binary-search
+3
+81
+Search in Rotated Sorted Array II
+LeetCode
+Medium
+sorting, binary-search
+4
+153
+Find Minimum in Rotated Sorted Array
+LeetCode
+Medium
+sorting, binary-search
+5
+162
+Find Peak Element
+LeetCode
+Medium
+sorting, binary-search
+6
+34
+Find First and Last Position of Element in Sorted Array
+LeetCode
+Medium
+sorting, binary-search
+7
+278
+First Bad Version
+LeetCode
+Easy
+sorting, binary-search
+8
+852
+Peak Index in a Mountain Array
+LeetCode
+Medium
+sorting, binary-search
+9
+287
+Find the Duplicate Number
+LeetCode
+Medium
+sorting, two-pointers
+10
+374
+Guess Number Higher or Lower
+LeetCode
+Easy
+sorting, binary-search
+11
+744
+Find Smallest Letter Greater Than Target
+LeetCode
+Easy
+sorting, binary-search
+12
+540
+Single Element in a Sorted Array
+LeetCode
+Medium
+sorting, binary-search
+13
+4
+Median of Two Sorted Arrays
+LeetCode
+Hard
+sorting, binary-search
+14
+875
+Koko Eating Bananas
+LeetCode
+Medium
+sorting, binary-search
+15
+1011
+Capacity To Ship Packages Within D Days
+LeetCode
+Medium
+sorting, binary-search
+16
+410
+Split Array Largest Sum
+LeetCode
+Hard
+sorting, binary-search, dp
+17
+69
+Sqrt(x)
+LeetCode
+Easy
+sorting, binary-search
+18
+912
+Sort an Array
+LeetCode
+Medium
+sorting
+19
+148
+Sort List
+LeetCode
+Medium
+sorting, linked-list
+20
+56
+Merge Intervals
+LeetCode
+Medium
+sorting, intervals
+21
+88
+Merge Sorted Array
+LeetCode
+Easy
+sorting, two-pointers
+22
+215
+Kth Largest Element in an Array
+LeetCode
+Medium
+sorting, heap
+23
+179
+Largest Number
+LeetCode
+Medium
+sorting, string
+24
+493
+Reverse Pairs
+LeetCode
+Hard
+sorting, merge-sort
+25
+242
+Valid Anagram
+LeetCode
+Easy
+sorting, hash-table
+26
+75
+Sort Colors
+LeetCode
+Medium
+sorting, two-pointers
+27
+451
+Sort Characters By Frequency
+LeetCode
+Medium
+sorting, hash-table
+28
+274
+H-Index
+LeetCode
+Medium
+sorting
+29
+283
+Move Zeroes
+LeetCode
+Easy
+sorting, two-pointers
+30
+347
+Top K Frequent Elements
+LeetCode
+Medium
+sorting, heap, hash-table
+31
+539
+Minimum Time Difference
+LeetCode
+Medium
+sorting
+32
+969
+Pancake Sorting
+LeetCode
+Medium
+sorting
+33
+506
+Relative Ranks
+LeetCode
+Easy
+sorting
+34
+977
+Squares of a Sorted Array
+LeetCode
+Easy
+sorting, two-pointers
+35
+240
+Search a 2D Matrix II
+LeetCode
+Medium
+sorting, binary-search, matrix
+36
+378
+Kth Smallest Element in a Sorted Matrix
+LeetCode
+Medium
+sorting, heap, binary-search
+37
+350
+Intersection of Two Arrays II
+LeetCode
+Easy
+sorting, hash-table
+38
+-
+Bubble Sort
+HackerRank
+Easy
+sorting
+39
+-
+Comparator Based Sorting
+HackerRank
+Easy
+sorting
+40
+-
+Insertion Sort Part 1
+HackerRank
+Easy
+sorting
+41
+-
+Insertion Sort Part 2
+HackerRank
+Easy
+sorting
+42
+-
+Correctness and Loop Invariant
+HackerRank
+Easy
+sorting
+43
+-
+Counting Sort 1
+HackerRank
+Easy
+sorting
+44
+-
+Counting Sort 2
+HackerRank
+Easy
+sorting
+45
+-
+Counting Sort 3
+HackerRank
+Easy
+sorting
+46
+-
+Quicksort - Partition
+HackerRank
+Easy
+sorting
+47
+-
+Quicksort - Sorting
+HackerRank
+Medium
+sorting
+48
+-
+Quicksort - Median
+HackerRank
+Medium
+sorting
+49
+-
+Closest Numbers
+HackerRank
+Easy
+sorting
+50
+-
+Big Sorting
+HackerRank
+Easy
+sorting, string
+51
+-
+Find the Median
+HackerRank
+Easy
+sorting
+52
+-
+Minimum Absolute Difference in an Array
+HackerRank
+Easy
+sorting
+53
+-
+Mark and Toys
+HackerRank
+Easy
+sorting, greedy
+54
+-
+Ice Cream Parlour
+HackerRank
+Medium
+sorting, binary-search
+55
+-
+Lonely Integer
+HackerRank
+Easy
+sorting, bit-manipulation
+56
+-
+Sherlock and Array
+HackerRank
+Easy
+sorting, prefix-sum
+57
+-
+Minimum Loss
+HackerRank
+Medium
+sorting, binary-search
+58
+-
+Intro to Tutorial Challenges
+HackerRank
+Easy
+sorting
+59
+-
+Running Time of Algorithms
+HackerRank
+Easy
+sorting
+60
+-
+Jim and the Orders
+HackerRank
+Easy
+sorting
+
+DSA: Bit Manipulation (17 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+136
+Single Number
+LeetCode
+Easy
+bit-manipulation
+2
+191
+Number of 1 Bits
+LeetCode
+Easy
+bit-manipulation
+3
+137
+Single Number II
+LeetCode
+Medium
+bit-manipulation
+4
+260
+Single Number III
+LeetCode
+Medium
+bit-manipulation
+5
+268
+Missing Number
+LeetCode
+Easy
+bit-manipulation, math
+6
+289
+Game of Life
+LeetCode
+Medium
+bit-manipulation, matrix
+7
+301
+Remove Invalid Parentheses
+LeetCode
+Hard
+bit-manipulation, backtracking
+8
+338
+Counting Bits
+LeetCode
+Easy
+bit-manipulation, dp
+9
+371
+Sum of Two Integers
+LeetCode
+Medium
+bit-manipulation
+10
+389
+Find the Difference
+LeetCode
+Easy
+bit-manipulation, hash-table
+11
+400
+Nth Digit
+LeetCode
+Medium
+bit-manipulation, math
+12
+405
+Convert a Number to Hexadecimal
+LeetCode
+Easy
+bit-manipulation, math
+13
+421
+Maximum XOR of Two Numbers in an Array
+LeetCode
+Medium
+bit-manipulation, trie
+14
+461
+Hamming Distance
+LeetCode
+Easy
+bit-manipulation
+15
+476
+Number Complement
+LeetCode
+Easy
+bit-manipulation
+16
+493
+Reverse Pairs
+LeetCode
+Hard
+bit-manipulation, merge-sort
+17
+491
+Non-decreasing Subsequences
+LeetCode
+Medium
+bit-manipulation, backtracking
+
+DSA: Math & Geometry (4 questions)
+S.No
+LC#
+Title
+Platform
+Difficulty
+Tags
+1
+-
+Mini-Max Sum
+HackerRank
+Easy
+math, array
+2
+-
+Ice Cream Parlour
+HackerRank
+Medium
+math, hash-table
+3
+-
+Sherlock and Array
+HackerRank
+Easy
+math, prefix-sum
+4
+-
+Between Two Sets
+HackerRank
+Easy
+math, gcd
+
+Data Schemas for Database Migration
+Current localStorage Keys & Schemas
+• StepUp: Main storage: answers (Record<questionId, StepAnswers>), progress (Record<questionId, PrepProgress>), settings (theme, apiKey, aiProvider, model, targetLevel), streak (lastPracticeDate, currentStreak, longestStreak, totalSessions)
+• StepUp_DSA_Questions: Custom DSA questions array: DSAQuestion[] { id, topic, platform, questionNumber, title, leetcodeUrl, difficulty, tags }
+• StepUp_DSA_Status: User DSA progress: Record<questionId, UserDSAStatus> { dsaQuestionId, status (NOT_STARTED|COMPLETED|PARTIAL|NOT_SOLVED|ERRORS), lastUpdatedAt, notes }
+• StepUp_AI_Questions: AI-generated questions: Question[] (full question objects with steps)
+• StepUp_PracticeHistory: Practice submission history: PracticeSubmission[] { id, questionId, category, timestamp, stepAnswers, validationResults, score }
+
+Proposed Database Tables
+• users (id UUID PK, email, display_name, avatar_url, target_level, theme, created_at)
+• questions (id UUID PK, external_id TEXT UNIQUE, title, description, difficulty, category, tags JSONB, estimated_minutes, constraints, steps JSONB, lld_steps JSONB, db_steps JSONB, td_steps JSONB, star_steps JSONB, is_ai_generated BOOLEAN, created_by UUID FK, created_at)
+• dsa_questions (id UUID PK, external_id TEXT UNIQUE, topic, platform, question_number, title, leetcode_url, difficulty, tags JSONB, created_by UUID FK)
+• user_answers (id UUID PK, user_id UUID FK, question_id UUID FK, category, step_answers JSONB, last_step INT, created_at, updated_at, UNIQUE(user_id, question_id))
+• user_progress (id UUID PK, user_id UUID FK, question_id UUID FK, category, completed_steps INT, total_steps INT, score INT, validated BOOLEAN, last_updated, UNIQUE(user_id, question_id))
+• user_dsa_status (id UUID PK, user_id UUID FK, dsa_question_id UUID FK, status TEXT, notes TEXT, last_updated, UNIQUE(user_id, dsa_question_id))
+• practice_submissions (id UUID PK, user_id UUID FK, question_id UUID FK, category, step_answers JSONB, validation_results JSONB, score INT, submitted_at)
+• user_streaks (id UUID PK, user_id UUID FK UNIQUE, last_practice_date DATE, current_streak INT, longest_streak INT, total_sessions INT)
+• user_settings (id UUID PK, user_id UUID FK UNIQUE, ai_provider TEXT, model TEXT, custom_model TEXT, use_custom_model BOOLEAN, target_level TEXT)

@@ -1,0 +1,113 @@
+StepUp
+Backend / API PRD
+Version 1.0 — March 2026
+
+1. Architecture Overview
+StepUp currently operates as a client-side SPA with external API integrations. The backend architecture consists of:
+	•	Client-side localStorage for all data persistence (answers, progress, settings, streaks)
+	•	OpenRouter API (external) for AI-powered validation and feedback
+	•	Browser MediaRecorder API for voice recording
+	•	No dedicated backend server — all logic runs in the browser
+1.1 Current Architecture Diagram
+[Browser SPA] → [OpenRouter API] → [LLM Models (Gemini/GPT/Claude)]
+[Browser SPA] → [localStorage] → [Answers, Progress, Settings, DSA Tracking]
+2. AI Validation Engine
+The core backend service is the AI validation engine (src/lib/aiValidation.ts) which evaluates user answers against rubrics.
+2.1 API Integration
+Parameter
+Value
+Provider
+OpenRouter (openrouter.ai)
+Default Model
+google/gemini-2.0-flash-001
+Custom Model Support
+Yes — user can configure any OpenRouter model
+Temperature
+0.3 (deterministic)
+Max Tokens
+2,500 per validation call
+Auth
+Bearer token via user-provided API key
+Fallback
+Mock validation with pre-defined responses when no API key
+2.2 Validation Flow
+1. User clicks “Proceed & Validate” on any step
+2. WorkspaceContext.validateStep() is called with the current step index
+3. aiValidate() constructs a prompt with:
+	•	Question context (title, description, constraints)
+	•	Step-specific instructions and rubric from question config
+	•	User’s answers for the current step
+	•	Step-specific evaluation rules (e.g., Core Entities rules, API rules)
+	•	For HLD/Deep Dives: diagram shapes serialized with symbol legend
+4. Response is parsed as JSON with status and feedback messages
+5. Results are stored in state and rendered in FeedbackPanel
+2.3 Step-Specific Validation Rules
+2.3.1 Core Entities
+	•	Evaluates only abstract domain concepts — NOT database schemas
+	•	No penalty for missing relationships or junction entities
+	•	Scoring: 3+ relevant entities = OK, < 3 = needs improvement
+2.3.2 API Interface
+	•	Evaluates ONLY core functional endpoints that match requirements
+	•	Does NOT penalize for missing CRUD, auth, error handling, or detailed schemas
+	•	Interview-context evaluation: focuses on core operations coverage
+2.3.3 HLD Diagram
+	•	Symbol Legend provided to LLM: rectangle=Service, cylinder=Database, diamond=Decision, circle=Entry point, cloud=External, hexagon=Processing
+	•	Arrow connections mapped to component names for context
+	•	Evaluates: component coverage, logical connections, separation of concerns
+	•	Does NOT evaluate text formatting or aesthetic layout
+2.3.4 Deep Dives (Holistic)
+	•	Evaluates diagram + all text answers against ALL functional and non-functional requirements
+	•	Checks for consistency across the entire design
+	•	Includes diagram symbol legend and connection mapping
+
+3. AI Question Generator
+The AI Question Generator (src/lib/aiQuestionGenerator.ts) allows users to create custom practice questions using AI.
+	•	Generates full question configs including steps, rubrics, and deep dive topics
+	•	Stores generated questions in localStorage
+	•	Merged with static questions via questionStore.ts
+4. Interview Mode
+Live AI interviewer simulation that:
+	•	Presents questions conversationally
+	•	Responds to clarifying questions
+	•	Guides the interview flow
+	•	Uses the same OpenRouter API integration
+5. Data Export (PDF)
+Multiple PDF export modules for each category:
+Module
+Exports
+exportPdf.ts
+HLD workspace answers + diagram
+exportLldPdf.ts
+LLD domain model + methods + patterns
+exportDbPdf.ts
+DB entities + access patterns + indexes
+exportStarPdf.ts
+STAR story + follow-ups
+exportTdPdf.ts
+TD concepts + practical + tradeoffs
+	•	Uses jsPDF library for client-side PDF generation
+	•	Includes question context, all answers, and validation feedback
+
+6. API Key Management
+6.1 User-Provided API Key
+	•	Stored in localStorage under StepUp.settings.apiKey
+	•	ApiKeyDialog component for configuration
+	•	Supports model selection from OpenRouter’s catalog
+6.2 File-Based API Key
+	•	Alternative: reads from /public/private/key.txt
+	•	Fetched via fileApiKey.ts on app load
+	•	Fallback when user hasn’t configured their own key
+7. Error Handling & Fallbacks
+	•	API errors: caught and surfaced via toast notifications
+	•	No API key: falls back to mock validation with pre-defined feedback
+	•	Mock validation modules: mockValidation.ts, lldMockValidation.ts, dbMockValidation.ts, tdMockValidation.ts, starMockValidation.ts
+	•	JSON parse errors: graceful fallback with generic feedback
+8. Future Backend Requirements
+For scaling beyond client-side, the following backend services are recommended:
+	•	User authentication (email/OAuth) for cross-device sync
+	•	Server-side AI proxy to protect API keys
+	•	PostgreSQL database for persistent storage
+	•	Supabase/Lovable Cloud integration for managed backend
+	•	Real-time collaboration for mock interview pairing
+	•	Analytics pipeline for tracking user progress at scale
+	•	Rate limiting on AI validation calls
